@@ -1,0 +1,171 @@
+/* Importation de la police Roboto depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Corps de la page - police, couleur et fond */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header - Fond sombre et centrage du texte */
+header {
+    background-color: #2d3436; /* Couleur sombre élégante */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Bar de navigation - Affichage en ligne, avec des effets de survol */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #00b894; /* Couleur verte élégante pour le survol */
+}
+
+/* Section générale - Padding et shadow */
+section {
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Titres des sections */
+h2 {
+    color: #2d3436;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #00b894;
+    padding-bottom: 10px;
+}
+
+/* Liens dans le pied de page */
+footer {
+    background-color: #2d3436;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+footer a {
+    color: #00b894;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+/* Formulaire - Champs de formulaire élégants */
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #2d3436;
+    transition: border 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #00b894;
+    outline: none;
+}
+
+/* Bouton d'envoi - Couleur verte avec effet hover */
+button {
+    background-color: #00b894;
+    color: white;
+    font-size: 16px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #098e73;
+}
+
+/* Vidéo - responsive et bord arrondi */
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Tableaux - Style léger et clair */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,
+table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #f1f1f1;
+    color: #2d3436;
+    text-transform: uppercase;
+}
+
+/* Effet de transition pour le texte et les éléments de section */
+section h2, section p {
+    transition: transform 0.3s ease;
+}
+
+section:hover h2, section:hover p {
+    transform: translateY(-5px);
+}
+
+/* Effet sur les liens au survol dans le contenu */
+a {
+    color: #00b894;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #098e73;
+}
